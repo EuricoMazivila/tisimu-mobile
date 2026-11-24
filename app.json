@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Tisimu",
+    "slug": "tisimu",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#062B63"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "org.igreja.tisimu"
+    },
+    "android": {
+      "package": "org.igreja.tisimu",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#064A9B"
+      }
+    },
+    "scheme": "tisimu",
+    "plugins": [
+      "expo-router",
+      "expo-sqlite"
+    ],
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
