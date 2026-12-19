@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { Alert, ScrollView, StyleSheet, Text, View } from 'react-native'
+import { Alert, Linking, ScrollView, StyleSheet, Text, View } from 'react-native'
 import { LinearGradient } from 'expo-linear-gradient'
 import Constants from 'expo-constants'
 import { useRouter } from 'expo-router'
@@ -11,6 +11,18 @@ import { useColors, useTheme } from '../../src/hooks/useTheme'
 import { useAppDispatch, useAppSelector } from '../../src/store/hooks'
 import { setFontSize, setThemeMode } from '../../src/store/slices/settingsSlice'
 import { FONT_SIZES, fontSizeLabel, fonts } from '../../src/theme'
+
+const WHATSAPP_NUMBER = '258840340634'
+const WHATSAPP_MESSAGE = 'Olá! Escrevo sobre a aplicação Tisimu.'
+
+async function openWhatsApp() {
+  const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`
+  try {
+    await Linking.openURL(url)
+  } catch {
+    Alert.alert('WhatsApp', 'Não foi possível abrir o WhatsApp. Contacte-nos pelo número +258 84 034 0634.')
+  }
+}
 
 export default function SettingsScreen() {
   const c = useColors()
@@ -33,6 +45,7 @@ export default function SettingsScreen() {
         />
         <SettingsItem icon="information-circle" label="Sobre a aplicação" onPress={() => router.push('/about')} />
         <SettingsItem icon="help-circle" label="Ajuda" onPress={() => router.push('/help')} />
+        <SettingsItem icon="logo-whatsapp" iconColor="#25D366" label="Contactar via WhatsApp" onPress={openWhatsApp} />
 
         <LinearGradient colors={[c.tint, c.surface]} style={s.footer}>
           <Logo width={96} color={c.primary} />

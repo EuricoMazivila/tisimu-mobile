@@ -6,6 +6,8 @@ import { useColors } from '../hooks/useTheme'
 interface Props {
   icon: React.ComponentProps<typeof Ionicons>['name']
   label: string
+  /** overrides the default (primary) icon colour */
+  iconColor?: string
   value?: string
   onPress?: () => void
   /** when set, shows a switch instead of the chevron */
@@ -13,7 +15,7 @@ interface Props {
   onSwitch?: (v: boolean) => void
 }
 
-export default function SettingsItem({ icon, label, value, onPress, switchValue, onSwitch }: Props) {
+export default function SettingsItem({ icon, label, iconColor, value, onPress, switchValue, onSwitch }: Props) {
   const c = useColors()
   const isSwitch = switchValue !== undefined
   return (
@@ -23,7 +25,7 @@ export default function SettingsItem({ icon, label, value, onPress, switchValue,
       android_ripple={{ color: c.tint }}
       style={[s.row, { borderBottomColor: c.border }]}
     >
-      <Ionicons name={icon} size={24} color={c.primary} style={s.icon} />
+      <Ionicons name={icon} size={24} color={iconColor ?? c.primary} style={s.icon} />
       <Text style={[s.label, { color: c.text }]}>{label}</Text>
       {value ? <Text style={[s.value, { color: c.accent }]}>{value}</Text> : null}
       {isSwitch

@@ -5,7 +5,7 @@ export const BOOKS: Record<BookKey, BookInfo> = {
     key: 'tisimu',
     name: 'Tisimu ta Ivangeli',
     short: 'Tisimu ta Ivangeli',
-    subtitle: 'Hinário da Igreja Metodista Unida, com partituras Tonic Sol-fa',
+    subtitle: 'Hinário com partituras Tonic Sol-fa',
   },
   rindzelane: {
     key: 'rindzelane',
