@@ -81,7 +81,7 @@ export const repository: Repository = {
     const db = await getDb()
     const bookSql = book ? 'AND h.book = ?' : ''
     const bookArg = book ? [book] : []
-    const bookOrder = "CASE h.book WHEN 'tisimu' THEN 0 ELSE 1 END"
+    const bookOrder = "CASE h.book WHEN 'tisimu' THEN 0 WHEN 'rindzelane' THEN 1 ELSE 2 END"
     if (/^\d+[a-z]?$/.test(q)) {
       const rows = await db.getAllAsync<SummaryRow>(
         `SELECT ${COLS} FROM hymns h WHERE h.id LIKE ? ${bookSql}

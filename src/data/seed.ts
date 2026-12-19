@@ -1,9 +1,10 @@
 import tisimuRaw from './hymns.json'
 import rindzelaneRaw from './rindzelane.json'
+import mhalamhalaRaw from './mhalamhala.json'
 import type { BookKey, Hymn, RawHymn } from '../domain/types'
 
 /** Bump when the source JSON files change: the database is rebuilt. */
-export const DATA_VERSION = 8
+export const DATA_VERSION = 10
 
 export const norm = (s: string): string =>
   s
@@ -29,6 +30,7 @@ export interface HymnRecord {
 const SOURCES: [BookKey, RawHymn[]][] = [
   ['tisimu', tisimuRaw as RawHymn[]],
   ['rindzelane', rindzelaneRaw as RawHymn[]],
+  ['mhalamhala', mhalamhalaRaw as RawHymn[]],
 ]
 
 export const scoresOf = (h: RawHymn): string[] => h.scores ?? (h.score ? [h.score] : [])

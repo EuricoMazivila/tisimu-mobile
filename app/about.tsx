@@ -19,7 +19,7 @@ export default function AboutScreen() {
         <Text style={[s.name, { color: c.text, fontFamily: fonts.serif }]}>Tisimu</Text>
         <Text style={[s.muted, { color: c.muted }]}>Hinário Digital Cristão · versão {version}</Text>
         <Text style={[s.p, { color: c.text }]}>
-          Reúne os cânticos de dois hinários da igreja num só lugar, para consultar a letra e a partitura sem ligação à Internet.
+          Reúne os cânticos de três hinários da igreja num só lugar, para consultar a letra e a partitura sem ligação à Internet.
         </Text>
         {BOOK_KEYS.map((k) => {
           const b = bookInfo(k)

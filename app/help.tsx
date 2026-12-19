@@ -6,7 +6,7 @@ import { useColors } from '../src/hooks/useTheme'
 
 const TIPS: { icon: React.ComponentProps<typeof Ionicons>['name']; title: string; text: string }[] = [
   { icon: 'book', title: 'Escolher o hinário', text: 'No Início ou em Hinários, toque em Tisimu ta Ivangeli ou em Rindzelani.' },
-  { icon: 'search', title: 'Pesquisar', text: 'Escreva o número, o título ou uma palavra da letra. Pode pesquisar nos dois hinários ou só num.' },
+  { icon: 'search', title: 'Pesquisar', text: 'Escreva o número, o título ou uma palavra da letra. Pode pesquisar em todos os hinários ou só num.' },
   { icon: 'heart', title: 'Favoritos', text: 'Toque no coração para guardar um cântico. Ficam no telemóvel e aparecem em Favoritos.' },
   { icon: 'musical-notes', title: 'Partituras', text: 'Nos cânticos com partitura, toque em “Partitura (Tonic Sol-fa)”. Use dois dedos ou os botões + e − para ampliar, e arraste para mover.' },
   { icon: 'text', title: 'Tamanho da letra', text: 'Use A− e A+ no cântico, ou o Tamanho da letra nas Definições.' },

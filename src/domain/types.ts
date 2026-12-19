@@ -1,6 +1,6 @@
-export type BookKey = 'rindzelane' | 'tisimu'
-export const BOOK_KEYS: BookKey[] = ['tisimu', 'rindzelane']
-export const isBookKey = (v: unknown): v is BookKey => v === 'tisimu' || v === 'rindzelane'
+export type BookKey = 'rindzelane' | 'tisimu' | 'mhalamhala'
+export const BOOK_KEYS: BookKey[] = ['tisimu', 'rindzelane', 'mhalamhala']
+export const isBookKey = (v: unknown): v is BookKey => (BOOK_KEYS as unknown[]).includes(v)
 
 export interface BookInfo {
   key: BookKey

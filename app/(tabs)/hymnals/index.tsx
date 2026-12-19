@@ -15,7 +15,7 @@ export default function HymnalsScreen() {
     <View style={{ flex: 1, backgroundColor: c.surface }}>
       <AppHeader title="Hinários" right={<HeaderIcon name="search" label="Pesquisar" onPress={() => router.push('/search')} />} />
       <ScrollView contentContainerStyle={s.body}>
-        <Text style={[s.intro, { color: c.muted }]}>Escolha o hinário. Cada um tem a sua lista, e a pesquisa pode ser feita nos dois ao mesmo tempo.</Text>
+        <Text style={[s.intro, { color: c.muted }]}>Escolha o hinário. Cada um tem a sua lista, e a pesquisa pode ser feita em todos ao mesmo tempo.</Text>
         {BOOK_KEYS.map((key) => {
           const b = bookInfo(key)
           return <HymnalCard key={key} name={b.name} count={b.count} description={b.subtitle} onPress={() => openBook(router, key)} />

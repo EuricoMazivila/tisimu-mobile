@@ -13,4 +13,10 @@ export const BOOKS: Record<BookKey, BookInfo> = {
     short: 'Rindzelani',
     subtitle: 'Cânticos de Tisimu Tiswa, incluindo os Milayo ya Khume',
   },
+  mhalamhala: {
+    key: 'mhalamhala',
+    name: 'Mhalamala',
+    short: 'Mhalamala',
+    subtitle: 'Mhalamhala ya Evangeli — Tinsimu ta Vutomi, com hinos em Tsonga, Português e Inglês',
+  },
 }

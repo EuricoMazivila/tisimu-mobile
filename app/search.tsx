@@ -18,6 +18,7 @@ const SCOPES: { value: SearchScope; label: string }[] = [
   { value: 'all', label: 'Todos' },
   { value: 'tisimu', label: BOOKS.tisimu.short },
   { value: 'rindzelane', label: BOOKS.rindzelane.short },
+  { value: 'mhalamhala', label: BOOKS.mhalamhala.short },
 ]
 
 export default function SearchScreen() {
@@ -54,7 +55,7 @@ export default function SearchScreen() {
 
       <View style={{ flex: 1, marginTop: 8 }}>
         {!query.trim() ? (
-          <EmptyState icon="search" title="Pesquise nos dois hinários" text="Escreva o número, o título ou uma palavra da letra." />
+          <EmptyState icon="search" title="Pesquise nos hinários" text="Escreva o número, o título ou uma palavra da letra." />
         ) : status === 'error' ? (
           <ErrorState message={error ?? undefined} onRetry={search} />
         ) : !results || typing ? (

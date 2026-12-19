@@ -2,7 +2,7 @@
 // Android and iOS use repository.ts (SQLite).
 import { buildRecords, norm, recordToHymn, type HymnRecord } from './seed'
 import { MAX_RECENTS, type Page, type Repository } from './repository.types'
-import type { BookKey, HymnSummary, ListFilter } from '../domain/types'
+import { BOOK_KEYS, type BookKey, type HymnSummary, type ListFilter } from '../domain/types'
 
 let records: HymnRecord[] = []
 const summary = (r: HymnRecord): HymnSummary => ({ book: r.book, id: r.id, title: r.title, hasScore: r.hasScore })
@@ -46,7 +46,7 @@ export const repository: Repository = {
     const q = norm(query)
     if (!q) return []
     const pool = records.filter((r) => !book || r.book === book)
-    const rank = (r: HymnRecord) => (r.book === 'tisimu' ? 0 : 1)
+    const rank = (r: HymnRecord) => BOOK_KEYS.indexOf(r.book)
     let res: HymnRecord[]
     if (/^\d+[a-z]?$/.test(q)) {
       res = pool.filter((r) => r.id.startsWith(q)).sort((a, b) => Number(b.id === q) - Number(a.id === q) || rank(a) - rank(b) || a.ord - b.ord)
