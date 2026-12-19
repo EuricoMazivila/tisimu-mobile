@@ -3,7 +3,7 @@ import rindzelaneRaw from './rindzelane.json'
 import type { BookKey, Hymn, RawHymn } from '../domain/types'
 
 /** Bump when the source JSON files change: the database is rebuilt. */
-export const DATA_VERSION = 1
+export const DATA_VERSION = 8
 
 export const norm = (s: string): string =>
   s

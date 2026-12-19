@@ -6,7 +6,7 @@ import { useRouter } from 'expo-router'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import HymnalCard from '../../src/ui/HymnalCard'
 import HymnSearchBar from '../../src/ui/HymnSearchBar'
-import { Cross } from '../../src/ui/art'
+import { StaffLogo } from '../../src/ui/art'
 import { bookInfo } from '../../src/services/hymnService'
 import { BOOK_KEYS } from '../../src/domain/types'
 import { openBook } from '../../src/ui/nav'
@@ -45,7 +45,7 @@ export default function HomeScreen() {
           </Pressable>
         </View>
         <View style={s.welcome}>
-          <Cross size={18} color="#FFFFFF" accent="#E7B52E" />
+          <StaffLogo width={92} line="#FFFFFF" note="#FFFFFF" outline="#0B4A9A" />
           <Text style={[s.hello, { fontFamily: fonts.serif }]}>Louvai ao Senhor{'\n'}com cânticos</Text>
           <View style={s.verseCard}>
             <Text style={[s.verse, { fontFamily: fonts.serif }]}>“Tudo quanto tem fôlego louve ao Senhor.”</Text>

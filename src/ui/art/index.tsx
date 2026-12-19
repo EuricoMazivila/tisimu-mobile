@@ -99,3 +99,21 @@ export function Logo({ width = 120, color = '#064A9B' }: { width?: number; color
     </Svg>
   )
 }
+
+/** App emblem: music staff, golden cross above it and a pair of notes (same drawing as the app icon). */
+export function StaffLogo({ width = 300, line = '#064A9B', note = '#062B63', outline = '#FFFFFF' }: { width?: number; line?: string; note?: string; outline?: string }) {
+  const d = 'M18 8 L40 4 L40 32 A7 6 0 1 1 36 26.4 L36 12 L22 14.6 L22 38 A7 6 0 1 1 18 32.4 Z'
+  return (
+    <Svg width={width} height={(width * 660) / 780} viewBox="122 140 780 660">
+      {[0, 1, 2, 3, 4].map((i) => (
+        <Path key={i} d={`M150 ${480 + i * 62}H874`} stroke={line} strokeWidth={12} strokeLinecap="round" opacity={0.85} />
+      ))}
+      <Rect x={486} y={150} width={52} height={300} rx={10} fill="#E7B52E" />
+      <Rect x={424} y={228} width={176} height={52} rx={10} fill="#E7B52E" />
+      <G transform="translate(317 438) scale(8)">
+        <Path d={d} fill="none" stroke={outline} strokeWidth={2} strokeLinejoin="round" />
+        <Path d={d} fill={note} />
+      </G>
+    </Svg>
+  )
+}
