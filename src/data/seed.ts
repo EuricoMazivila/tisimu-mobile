@@ -4,7 +4,7 @@ import mhalamhalaRaw from './mhalamhala.json'
 import type { BookKey, Hymn, RawHymn } from '../domain/types'
 
 /** Bump when the source JSON files change: the database is rebuilt. */
-export const DATA_VERSION = 10
+export const DATA_VERSION = 12
 
 export const norm = (s: string): string =>
   s

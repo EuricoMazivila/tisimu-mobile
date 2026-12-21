@@ -15,8 +15,8 @@ export const BOOKS: Record<BookKey, BookInfo> = {
   },
   mhalamhala: {
     key: 'mhalamhala',
-    name: 'Mhalamala',
-    short: 'Mhalamala',
+    name: 'Mhalamhala',
+    short: 'Mhalamhala',
     subtitle: 'Mhalamhala ya Evangeli — Tinsimu ta Vutomi, com hinos em Tsonga, Português e Inglês',
   },
 }
